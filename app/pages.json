@@ -11,12 +11,6 @@
 		      "style": {
 		        "navigationBarTitleText": "历史数据"
 		      }
-		},
-		{
-			"path": "pages/historyData/historyData",
-			"style": {
-				"navigationBarTitleText": "历史数据"
-			}
 		}
 	],
 	"globalStyle": {
