@@ -1,4 +1,4 @@
-# STM32 多功能环境监测系统（OneNet MQTT + 手机 App + PCB）
+# 🌡️ STM32 多功能环境监测系统（OneNet MQTT + 手机 App + PCB）
 
 **STM32 Multi-Sensor Environment Monitor (OneNet MQTT + Mobile App + PCB)**
 
